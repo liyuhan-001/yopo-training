@@ -1,0 +1,33 @@
+{
+  "date": "2026-10-18",
+  "python_3_8_syntax": "passed",
+  "offline_tests_passed": 14,
+  "tests": [
+    "sphere face/corner/tangent/inside",
+    "swept contact between odometry samples",
+    "ground contact",
+    "building and ground clearance separation",
+    "random minima vs dense reference",
+    "gap invalidation",
+    "side bypass and overflight",
+    "route gate completion",
+    "domain and timestamps",
+    "logger/analyzer round trip and corruption rejection",
+    "timeout",
+    "install/idempotence/restore/refuse changed files"
+  ],
+  "map_function_cpp11_compile": "passed using API stubs, not actual ROS/PCL",
+  "map_points_validated": 740809,
+  "map_repeated_generation": "no duplicated accumulation",
+  "full_ubuntu_catkin_build": "not run",
+  "ros_cuda_flight": "not run",
+  "default_body_radius_m": 0.35,
+  "body_radius_source": "explicit experimental assumption, not measured",
+  "scene_preview": "visually inspected",
+  "v1_1_documentation_fix": {
+    "old_package_missing_guide_reproduced": true,
+    "targeted_manifest_repair_verified": true,
+    "install_without_documentation_verified": true,
+    "missing_runtime_file_still_rejected_before_writes": true
+  }
+}

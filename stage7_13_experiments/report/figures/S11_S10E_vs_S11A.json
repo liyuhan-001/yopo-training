@@ -1,0 +1,225 @@
+{
+  "S10E": [
+    {
+      "trial": 1,
+      "sections": {
+        "entry": {
+          "time_s": 1.090564872667846,
+          "mean_speed_mps": 3.669040968581313,
+          "min_building_clearance_m": 1.5338187218194412
+        },
+        "turn": {
+          "time_s": 1.5095627402361653,
+          "mean_speed_mps": 2.9145058090696896,
+          "min_building_clearance_m": 1.343141839685825
+        },
+        "exit": {
+          "time_s": 1.0418703756453613,
+          "mean_speed_mps": 3.8421184724913795,
+          "min_building_clearance_m": 1.515088571975363
+        }
+      },
+      "stop_time_s": 16.37000060081482,
+      "stop_error_mm": 18.833459023674155,
+      "cruise_peak_mps": 4.079815471848844,
+      "longest_fast_s": 1.7200336456298828,
+      "global_min_clearance_m": 1.343141839685825
+    },
+    {
+      "trial": 2,
+      "sections": {
+        "entry": {
+          "time_s": 1.0948895857960799,
+          "mean_speed_mps": 3.654661525820613,
+          "min_building_clearance_m": 1.5375720350178073
+        },
+        "turn": {
+          "time_s": 1.5442030441959025,
+          "mean_speed_mps": 2.9182881223748582,
+          "min_building_clearance_m": 1.329308713622812
+        },
+        "exit": {
+          "time_s": 1.0441185814546632,
+          "mean_speed_mps": 3.8343837526246043,
+          "min_building_clearance_m": 1.5054637591794608
+        }
+      },
+      "stop_time_s": 16.34999442100525,
+      "stop_error_mm": 18.60418418899405,
+      "cruise_peak_mps": 4.0701611166431055,
+      "longest_fast_s": 1.7000181674957275,
+      "global_min_clearance_m": 1.329308713622812
+    },
+    {
+      "trial": 3,
+      "sections": {
+        "entry": {
+          "time_s": 1.0904493056787634,
+          "mean_speed_mps": 3.6695493627892133,
+          "min_building_clearance_m": 1.5382985477567153
+        },
+        "turn": {
+          "time_s": 1.5417582099727005,
+          "mean_speed_mps": 2.9232756612114548,
+          "min_building_clearance_m": 1.3133733284348477
+        },
+        "exit": {
+          "time_s": 1.0427179591770255,
+          "mean_speed_mps": 3.8393495663422015,
+          "min_building_clearance_m": 1.51415419046304
+        }
+      },
+      "stop_time_s": 16.34008240699768,
+      "stop_error_mm": 19.093701515756017,
+      "cruise_peak_mps": 4.081298808911582,
+      "longest_fast_s": 1.7200019359588623,
+      "global_min_clearance_m": 1.3133733284348477
+    }
+  ],
+  "S11A": [
+    {
+      "trial": 1,
+      "sections": {
+        "entry": {
+          "time_s": 1.0972935234665353,
+          "mean_speed_mps": 3.6465494348274334,
+          "min_building_clearance_m": 1.539629727021949
+        },
+        "turn": {
+          "time_s": 1.578180910561681,
+          "mean_speed_mps": 2.7883904697170045,
+          "min_building_clearance_m": 1.4256079269318813
+        },
+        "exit": {
+          "time_s": 1.07185198596857,
+          "mean_speed_mps": 3.735132853470349,
+          "min_building_clearance_m": 1.5144053343620363
+        }
+      },
+      "stop_time_s": 16.70999050140381,
+      "stop_error_mm": 17.6320157792355,
+      "cruise_peak_mps": 4.0313198538207295,
+      "longest_fast_s": 1.6900079250335693,
+      "global_min_clearance_m": 1.3969617201611277,
+      "adjusted_and_accepted_by_section": {
+        "entry": [
+          6,
+          36
+        ],
+        "turn": [
+          7,
+          52
+        ],
+        "exit": [
+          3,
+          36
+        ],
+        "other": [
+          16,
+          243
+        ]
+      },
+      "position_near_global_minimum_m": [
+        19.746961720161128,
+        17.26671942342233,
+        1.9994120252406302
+      ]
+    },
+    {
+      "trial": 2,
+      "sections": {
+        "entry": {
+          "time_s": 1.0948146952707385,
+          "mean_speed_mps": 3.6549008191482373,
+          "min_building_clearance_m": 1.5390448332882603
+        },
+        "turn": {
+          "time_s": 1.653094898052796,
+          "mean_speed_mps": 2.6822112914197924,
+          "min_building_clearance_m": 1.4154086003512094
+        },
+        "exit": {
+          "time_s": 1.1178701991936217,
+          "mean_speed_mps": 3.5788101459284807,
+          "min_building_clearance_m": 1.6096593599015256
+        }
+      },
+      "stop_time_s": 16.670920848846436,
+      "stop_error_mm": 18.499189712547857,
+      "cruise_peak_mps": 4.0342454133847,
+      "longest_fast_s": 1.6599924564361572,
+      "global_min_clearance_m": 1.4154086003512094,
+      "adjusted_and_accepted_by_section": {
+        "entry": [
+          6,
+          36
+        ],
+        "turn": [
+          28,
+          55
+        ],
+        "exit": [
+          0,
+          36
+        ],
+        "other": [
+          9,
+          246
+        ]
+      },
+      "position_near_global_minimum_m": [
+        19.49772914731056,
+        1.0653609204430516,
+        2.0017560137363652
+      ]
+    },
+    {
+      "trial": 3,
+      "sections": {
+        "entry": {
+          "time_s": 1.0886708228630744,
+          "mean_speed_mps": 3.6754794499104313,
+          "min_building_clearance_m": 1.5426232049054724
+        },
+        "turn": {
+          "time_s": 1.6428670494185837,
+          "mean_speed_mps": 2.6893448966699665,
+          "min_building_clearance_m": 1.4215077351080003
+        },
+        "exit": {
+          "time_s": 1.1103604267699734,
+          "mean_speed_mps": 3.602796217838587,
+          "min_building_clearance_m": 1.6194173628088229
+        }
+      },
+      "stop_time_s": 16.680006504058838,
+      "stop_error_mm": 18.192257766802378,
+      "cruise_peak_mps": 4.033830827755445,
+      "longest_fast_s": 1.6999986171722412,
+      "global_min_clearance_m": 1.4215077351080003,
+      "adjusted_and_accepted_by_section": {
+        "entry": [
+          6,
+          36
+        ],
+        "turn": [
+          27,
+          55
+        ],
+        "exit": [
+          0,
+          37
+        ],
+        "other": [
+          8,
+          245
+        ]
+      },
+      "position_near_global_minimum_m": [
+        19.534903665874108,
+        1.115404590178488,
+        2.0015163174404127
+      ]
+    }
+  ]
+}

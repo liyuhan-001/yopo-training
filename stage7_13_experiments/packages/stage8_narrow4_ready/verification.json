@@ -1,0 +1,10 @@
+{
+  "offline_tests_passed": 23,
+  "policy_runtime_analyzer_tests": 19,
+  "install_supervisor_tests": 4,
+  "ubuntu_ros_flight_executed": false,
+  "simulator_rebuild_required": false,
+  "baseline_files_unchanged": 77,
+  "new_yopo_files": 4,
+  "fixture_note": "Scaled and relabelled old trajectories are offline test fixtures, not S8C flight results."
+}

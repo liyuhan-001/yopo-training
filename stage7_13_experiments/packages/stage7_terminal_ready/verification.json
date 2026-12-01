@@ -1,0 +1,32 @@
+{
+  "version": "terminal_v1",
+  "date": "2026-10-20",
+  "local_tests_passed": 15,
+  "test_groups": {
+    "trajectory_and_adapter": 7,
+    "installation_and_supervisor": 4,
+    "recording_and_outcome": 4
+  },
+  "verified": [
+    "Python 3.8 grammar for all packaged Python files",
+    "position/velocity/acceleration endpoint continuity",
+    "analytic reference speed/acceleration/jerk extrema checked against dense samples",
+    "fixed-map collision and domain rejection",
+    "feasible reference from both uploaded diag01/diag02 approach states",
+    "cruise handoff, HOLD and stale-odometry/tracking fault handling with mocks",
+    "simplified second-order feedback convergence only",
+    "installation idempotence and no baseline overwrite",
+    "real-recorder ownership design with mocked supervisor lifecycle",
+    "bag closes before planner stops and is included in result archive",
+    "unfinished bag cannot be marked successful",
+    "command loss and FAULT cannot be marked successful"
+  ],
+  "not_verified": [
+    "Ubuntu ROS runtime",
+    "actual YOPO neural inference in the modified process",
+    "actual SO3 quadrotor dynamics tracking",
+    "physical flight or unknown scenes"
+  ],
+  "reference": "https://github.com/ros/ros_comm/blob/noetic-devel/tools/rosbag/src/rosbag/rosbag_main.py",
+  "recorder_note": "Launch rosbag record executable directly, resolved with roslib.packages.find_node, so waiting observes the recorder process rather than the CLI forwarding process."
+}

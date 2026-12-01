@@ -1,0 +1,97 @@
+{
+  "body_radius": 0.35,
+  "run_id": "S7_A_w6_v2_r1_trial01_diag02",
+  "speed": 2.0,
+  "goal_radius": 1.0,
+  "goal": [
+    30.0,
+    0.0,
+    2.0
+  ],
+  "post_seconds": 10.0,
+  "timeout": 120.0,
+  "root": "/home/lyh/YOPO-source",
+  "out_dir": "/home/lyh/YOPO-source/stage7_experiment/runs/S7_A_w6_v2_r1_trial01_diag02",
+  "code_dir": "/home/lyh/YOPO-source/YOPO",
+  "files_sha256": {
+    "YOPO/stage7_logger.py": "cec20c70494e5e81a5e45dac57a3111192e8f54e912c7aaf2b08547fcd21007e",
+    "YOPO/stage7_geometry.py": "b791c149eba2edd014dcce4b1d8f74b3c952a8c0eb96df0d4e6d85105695b9c8",
+    "YOPO/stage7_scene.json": "94a3d40637d0714e2f2be9c84413643b31e16e88c11921349ab2d207641f3a53",
+    "YOPO/analyze_stage7.py": "8f9d6aec2c363b2a7df3491c79e2b7cb0ef6c626f998e1ca3d8de971e6f40684",
+    "YOPO/test_yopo_stage6.py": "4daa3d53fe6fd225e55b1dfbf17a0d228d734ea1600e10f33b8c5b760879510f",
+    "YOPO/test_yopo_ros.py": "f8b60ced311d220f7bdc8bf3fd7125f42b7d41f2c9d5bdcb64ff673a81891d36",
+    "YOPO/stage6_logger.py": "73a9fb783619bd4b265609b870c617e5ba950916ed54da997606d17c974e3231",
+    "YOPO/analyze_stage6.py": "25d2edee5859aa7de2142d951e4b9669d43003bf901d0a7e6e27eeac38b58a25",
+    "YOPO/config/traj_opt.yaml": "c8dae0ea9b21c60de9abce85e3ceecfbf0e3cf0ef56a5a8afab9743e788dc21f",
+    "YOPO/config/config.py": "1b22373c893701d599f30b5899d460025e8e323e30ee2ab14769912debd39407",
+    "YOPO/policy/primitive.py": "da56da6726dce2271547035e7a687229fc83ba53ad9599658dc42d7819deaebd",
+    "YOPO/policy/state_transform.py": "e542dfc4ca715aeb9d8ca375c373e34d845f901d9bdfeb089600a9865079d48d",
+    "Simulator/src/config/config.yaml": "114769ec4f56e82872857a2c8d51314eb3c813dfed3060fff874afec9ffc7895",
+    "Simulator/src/src/maps.cpp": "ef8c7ea0ac963a2cec122b6ef1be3acfa3dcbbea1798266b978e57e4876ad7ed",
+    "Controller/src/so3_quadrotor_simulator/launch/simulator_attitude_control.launch": "bd3e540ca23d12db6d4f0e17ff05acc47a715e67b855e44a642ba26533d9fc9a",
+    "Controller/src/so3_control/src/NetworkControl.cpp": "26d135db91ab2f30a8bfe9c164cea3c64a4a5080e9124a6b684fe61b6ef2ec96"
+  },
+  "collision_status": "inconclusive",
+  "scene_sha256": "97c043da275bfd73311ec00f4adabbf8c6e6eab1bbf799053f1a0ea80a88933d",
+  "body_model_note": "Assumed spherical proxy, NOT a measured vehicle dimension. Calibrate before physical-size claims.",
+  "time_definition": "odometry stamps; t0 is last fresh odometry before goal publish",
+  "status": "finished",
+  "scene": "S7_A_straight_w6_h8_v1",
+  "sensor_session": {
+    "id": "567585a2-92b1-4c8b-8d94-7d61bb31f570",
+    "scene_sha256": "97c043da275bfd73311ec00f4adabbf8c6e6eab1bbf799053f1a0ea80a88933d",
+    "body_radius_m": 0.35,
+    "binary": "/home/lyh/YOPO-source/Simulator/devel/lib/sensor_simulator/sensor_simulator_cuda",
+    "binary_sha256": "20608aafd67d8fea7be46242d2db1d63572577d6cd5056b3d85017c1aaece7c9"
+  },
+  "last_scene_check": {
+    "heartbeat_age_s": 0.05101966857910156,
+    "heartbeat": 1792414403.3007383,
+    "session_id": "567585a2-92b1-4c8b-8d94-7d61bb31f570",
+    "checks": {
+      "sensor_ready": true,
+      "heartbeat_fresh": true,
+      "scene_hash_matches": true,
+      "loaded_hash_matches": true,
+      "session_matches": true
+    }
+  },
+  "scene_session_verified": true,
+  "weight_file": "/home/lyh/YOPO-source/YOPO/saved/YOPO_1/epoch50.pth",
+  "weight_sha256": "09ec31094ed83e09702efc1facf18076564ebbe1afc164960c41036e16ba229f",
+  "plan_from_reference": false,
+  "use_sim_time": false,
+  "goal_publish_ros_time": 1792414371.0575738,
+  "start_odom_stamp": 1792414371.046867,
+  "start_position": [
+    0.0,
+    0.0,
+    2.007999912552484
+  ],
+  "start_velocity": [
+    0.0,
+    0.0,
+    7.852389851236826e-09
+  ],
+  "finish_reason": "left_evaluation_domain",
+  "samples": 3233,
+  "first_entry_elapsed_s": null,
+  "goal_region_entered": false,
+  "observed_duration_s": 32.320022106170654,
+  "frame_id": "world",
+  "collision_detected": false,
+  "first_contact": null,
+  "minimum_building_clearance_m": 2.16910238726321,
+  "minimum_obstacle_clearance_m": 1.6553924120445096,
+  "max_geometry_odom_gap_s": 0.010131359100341797,
+  "geometry_coverage_valid": false,
+  "outside_evaluation_domain": true,
+  "route_corridor_respected": true,
+  "route_gates_crossed": [
+    10,
+    20
+  ],
+  "route_completed": true,
+  "body_radius_m": 0.35,
+  "collision_model": "Assumed sphere vs solid AABBs and ground; straight segments between odometry samples; no impact physics"
+}

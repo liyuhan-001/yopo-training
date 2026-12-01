@@ -1,0 +1,43 @@
+{
+  "version": "speed3_v1",
+  "payload": {
+    "install.py": "a123f40cdc7c98d7f5921b8fc6e64e7da4cd2b64e33d93d5261d55c19beec82c",
+    "run_trial.py": "bd3d37ae5eaf10bec76a6c9eb9825ad0c67b2162e4570b0b56ec116f8c087b35",
+    "YOPO/analyze_speed3.py": "198806cb83da84073650f2bcacb312e73a46ea2f90696c5c0e29fe00fcbcdfda",
+    "YOPO/speed3_logger.py": "cd2bfdf6fe669c8d65e998106f64b4e2a21e925b9f529e1ad60546cd2fc4a8e1",
+    "YOPO/speed3_policy.py": "7986f1eeab747dfbd25afe9ddb7f7ca999047faaa2c8a10b24ee09b891c66a35",
+    "YOPO/test_yopo_speed3.py": "6074dc84fdb35b17843e90e3232d52986b15a11721258e6d32874276082b1233"
+  },
+  "install": [
+    "YOPO/test_yopo_speed3.py",
+    "YOPO/speed3_policy.py",
+    "YOPO/speed3_logger.py",
+    "YOPO/analyze_speed3.py"
+  ],
+  "dependencies": {
+    "YOPO/analyze_height.py": "ade92763dfa10ca69421d22278294b7bbdc4907113e0860c9a43144b80dce3d8",
+    "YOPO/analyze_stage6.py": "25d2edee5859aa7de2142d951e4b9669d43003bf901d0a7e6e27eeac38b58a25",
+    "YOPO/analyze_stage7.py": "8f9d6aec2c363b2a7df3491c79e2b7cb0ef6c626f998e1ca3d8de971e6f40684",
+    "YOPO/analyze_terminal.py": "ee9222a8a7b54fa0e75bbeb65a87d9c911b0943667a538b55644d75f91457633",
+    "YOPO/height_logger.py": "e26fceb03e001c9a04a65535f5e225499c39cce739e058ed711c554f502d1fc6",
+    "YOPO/height_policy.py": "1111cce74273be1a211a955940fa1b1f13d4a3d9a1ed62c2369e941ab3bdb019",
+    "YOPO/stage6_logger.py": "73a9fb783619bd4b265609b870c617e5ba950916ed54da997606d17c974e3231",
+    "YOPO/stage7_geometry.py": "b791c149eba2edd014dcce4b1d8f74b3c952a8c0eb96df0d4e6d85105695b9c8",
+    "YOPO/stage7_logger.py": "cec20c70494e5e81a5e45dac57a3111192e8f54e912c7aaf2b08547fcd21007e",
+    "YOPO/stage7_scene.json": "94a3d40637d0714e2f2be9c84413643b31e16e88c11921349ab2d207641f3a53",
+    "YOPO/terminal_logger.py": "9202b1fe229d2dd90d28672619766fc712ae6c085de11e4bfd4216ae4da5ee5e",
+    "YOPO/terminal_policy.py": "f06bbfa7dbbe3fb71f0748f33f6dab53a0c83b3fe1fbdb36e11cca9e29b91c94",
+    "YOPO/test_yopo_height.py": "e060f1aa62ee4769afd27b0f7ae96f70dc48a4a51d0f282854ae835b3e5dd4ef",
+    "YOPO/test_yopo_ros.py": "f8b60ced311d220f7bdc8bf3fd7125f42b7d41f2c9d5bdcb64ff673a81891d36",
+    "YOPO/test_yopo_stage6.py": "4daa3d53fe6fd225e55b1dfbf17a0d228d734ea1600e10f33b8c5b760879510f",
+    "YOPO/test_yopo_terminal.py": "209879d6bb6027ed5a2c89fd09f0032df4c9303a6b83fc94289ad95c6392fc98",
+    "YOPO/config/config.py": "1b22373c893701d599f30b5899d460025e8e323e30ee2ab14769912debd39407",
+    "YOPO/config/traj_opt.yaml": "c8dae0ea9b21c60de9abce85e3ceecfbf0e3cf0ef56a5a8afab9743e788dc21f",
+    "YOPO/policy/primitive.py": "da56da6726dce2271547035e7a687229fc83ba53ad9599658dc42d7819deaebd",
+    "YOPO/policy/state_transform.py": "e542dfc4ca715aeb9d8ca375c373e34d845f901d9bdfeb089600a9865079d48d",
+    "Simulator/src/config/config.yaml": "114769ec4f56e82872857a2c8d51314eb3c813dfed3060fff874afec9ffc7895",
+    "Simulator/src/src/maps.cpp": "ef8c7ea0ac963a2cec122b6ef1be3acfa3dcbbea1798266b978e57e4876ad7ed",
+    "Controller/src/so3_quadrotor_simulator/launch/simulator_attitude_control.launch": "bd3e540ca23d12db6d4f0e17ff05acc47a715e67b855e44a642ba26533d9fc9a",
+    "Controller/src/so3_control/src/NetworkControl.cpp": "26d135db91ab2f30a8bfe9c164cea3c64a4a5080e9124a6b684fe61b6ef2ec96"
+  }
+}

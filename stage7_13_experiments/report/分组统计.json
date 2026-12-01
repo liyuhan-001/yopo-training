@@ -1,0 +1,817 @@
+[
+  {
+    "group": "S7",
+    "description": "6 m直通道 初始版",
+    "stage": 7,
+    "records": 3,
+    "eligible_n": 0,
+    "passed": 0,
+    "record_pass": 0,
+    "means": {
+      "stop_s": null,
+      "stop_error_cm": null,
+      "peak_mps": null,
+      "building_clearance_m": null,
+      "height_min_m": null,
+      "height_max_m": null,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "sd": {
+      "stop_s": null,
+      "stop_error_cm": null,
+      "peak_mps": null,
+      "building_clearance_m": null,
+      "height_min_m": null,
+      "height_max_m": null,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "eligible_ids": []
+  },
+  {
+    "group": "S7B",
+    "description": "终点停车修正",
+    "stage": 7,
+    "records": 3,
+    "eligible_n": 3,
+    "passed": 3,
+    "record_pass": 3,
+    "means": {
+      "stop_s": 19.593352158864338,
+      "stop_error_cm": 0.8876098467064859,
+      "peak_mps": 2.01592080243037,
+      "building_clearance_m": 2.168779999352635,
+      "height_min_m": 1.9999775843704022,
+      "height_max_m": 3.150426246543619,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "sd": {
+      "stop_s": 0.015296441621377974,
+      "stop_error_cm": 0.0037827894173561565,
+      "peak_mps": 0.00125959791806862,
+      "building_clearance_m": 0.001742931764407687,
+      "height_min_m": 1.259468832798966e-07,
+      "height_max_m": 0.005901334755777821,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "eligible_ids": [
+      "S7B_A_w6_v2_r1_trial01",
+      "S7B_A_w6_v2_r1_trial02",
+      "S7B_A_w6_v2_r1_trial03"
+    ]
+  },
+  {
+    "group": "S7C",
+    "description": "2 m定高 2 m/s",
+    "stage": 7,
+    "records": 3,
+    "eligible_n": 3,
+    "passed": 3,
+    "record_pass": 3,
+    "means": {
+      "stop_s": 19.559978405634563,
+      "stop_error_cm": 0.8180567354856947,
+      "peak_mps": 1.9970875105732702,
+      "building_clearance_m": 2.176625419115451,
+      "height_min_m": 1.9998811526390787,
+      "height_max_m": 2.007999913642726,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "sd": {
+      "stop_s": 0.009977126588487253,
+      "stop_error_cm": 0.008633363061217345,
+      "peak_mps": 0.00040780597853655795,
+      "building_clearance_m": 0.0014541411376027176,
+      "height_min_m": 2.1758674582475964e-07,
+      "height_max_m": 7.390299301036963e-10,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "eligible_ids": [
+      "S7C_A_w6_v2_r1_z2_trial01",
+      "S7C_A_w6_v2_r1_z2_trial02",
+      "S7C_A_w6_v2_r1_z2_trial03"
+    ]
+  },
+  {
+    "group": "S7D",
+    "description": "2 m定高 3 m/s",
+    "stage": 7,
+    "records": 3,
+    "eligible_n": 3,
+    "passed": 3,
+    "record_pass": 3,
+    "means": {
+      "stop_s": 13.460338513056437,
+      "stop_error_cm": 1.9710178912891005,
+      "peak_mps": 3.0283062314973375,
+      "building_clearance_m": 2.191822807665825,
+      "height_min_m": 1.9993854099396036,
+      "height_max_m": 2.007999914287787,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "sd": {
+      "stop_s": 0.009795816512119655,
+      "stop_error_cm": 0.04394989088502925,
+      "peak_mps": 0.003771551229415565,
+      "building_clearance_m": 0.0012019310858146883,
+      "height_min_m": 2.850486400378215e-06,
+      "height_max_m": 2.10702844438861e-10,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "eligible_ids": [
+      "S7D_A_w6_v3_r1_z2_trial01",
+      "S7D_A_w6_v3_r1_z2_trial02",
+      "S7D_A_w6_v3_r1_z2_trial03"
+    ]
+  },
+  {
+    "group": "S7E",
+    "description": "2 m定高 4 m/s",
+    "stage": 7,
+    "records": 3,
+    "eligible_n": 3,
+    "passed": 3,
+    "record_pass": 3,
+    "means": {
+      "stop_s": 11.12668482462565,
+      "stop_error_cm": 1.7090347181260026,
+      "peak_mps": 3.9765775425217638,
+      "building_clearance_m": 2.203560425404841,
+      "height_min_m": 1.997429862479852,
+      "height_max_m": 2.008790938673422,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "sd": {
+      "stop_s": 0.005787109444280069,
+      "stop_error_cm": 0.07156645968337481,
+      "peak_mps": 0.008152265304897955,
+      "building_clearance_m": 0.003215184601107983,
+      "height_min_m": 7.996192953628913e-05,
+      "height_max_m": 0.0002139520303516556,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "eligible_ids": [
+      "S7E_A_w6_v4_r1_z2_trial01",
+      "S7E_A_w6_v4_r1_z2_trial02",
+      "S7E_A_w6_v4_r1_z2_trial03"
+    ]
+  },
+  {
+    "group": "S7_diag",
+    "description": "初始版诊断",
+    "stage": 7,
+    "records": 2,
+    "eligible_n": 0,
+    "passed": 0,
+    "record_pass": 0,
+    "means": {
+      "stop_s": null,
+      "stop_error_cm": null,
+      "peak_mps": null,
+      "building_clearance_m": null,
+      "height_min_m": null,
+      "height_max_m": null,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "sd": {
+      "stop_s": null,
+      "stop_error_cm": null,
+      "peak_mps": null,
+      "building_clearance_m": null,
+      "height_min_m": null,
+      "height_max_m": null,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "eligible_ids": []
+  },
+  {
+    "group": "S8A",
+    "description": "6至5至4 m收窄 2 m/s",
+    "stage": 8,
+    "records": 3,
+    "eligible_n": 3,
+    "passed": 3,
+    "record_pass": 3,
+    "means": {
+      "stop_s": 19.310000816981,
+      "stop_error_cm": 0.7372807724505756,
+      "peak_mps": 2.0105548156140527,
+      "building_clearance_m": 1.2150034425602998,
+      "height_min_m": 1.9994076283001545,
+      "height_max_m": 2.007999913597644,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "sd": {
+      "stop_s": 0.017318977632540547,
+      "stop_error_cm": 0.022353801205113658,
+      "peak_mps": 0.0016943078449802127,
+      "building_clearance_m": 0.008702922909865764,
+      "height_min_m": 0.000491565807933624,
+      "height_max_m": 5.459975094466239e-10,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "eligible_ids": [
+      "S8A_A_w6to4_v2_r1_z2_trial01",
+      "S8A_A_w6to4_v2_r1_z2_trial02",
+      "S8A_A_w6to4_v2_r1_z2_trial03"
+    ]
+  },
+  {
+    "group": "S8B",
+    "description": "收窄通道 3 m/s",
+    "stage": 8,
+    "records": 3,
+    "eligible_n": 3,
+    "passed": 3,
+    "record_pass": 3,
+    "means": {
+      "stop_s": 13.380116860071817,
+      "stop_error_cm": 1.9338995685823754,
+      "peak_mps": 3.058397323485081,
+      "building_clearance_m": 1.1931680732326775,
+      "height_min_m": 1.9994099088454713,
+      "height_max_m": 2.0079999131729505,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "sd": {
+      "stop_s": 0.01016892764061372,
+      "stop_error_cm": 0.034675647381602864,
+      "peak_mps": 0.009147092129548626,
+      "building_clearance_m": 0.006181733291652939,
+      "height_min_m": 3.3952547387537452e-06,
+      "height_max_m": 1.211226851944159e-09,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "eligible_ids": [
+      "S8B_A_w6to4_v3_r1_z2_trial01",
+      "S8B_A_w6to4_v3_r1_z2_trial02",
+      "S8B_A_w6to4_v3_r1_z2_trial03"
+    ]
+  },
+  {
+    "group": "S8C",
+    "description": "收窄通道 4 m/s",
+    "stage": 8,
+    "records": 3,
+    "eligible_n": 3,
+    "passed": 3,
+    "record_pass": 3,
+    "means": {
+      "stop_s": 10.8870898882548,
+      "stop_error_cm": 1.996950172691418,
+      "peak_mps": 4.013950453258626,
+      "building_clearance_m": 1.2570501028274916,
+      "height_min_m": 1.9993027135355868,
+      "height_max_m": 2.0079999135072724,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "sd": {
+      "stop_s": 0.005637384591957961,
+      "stop_error_cm": 0.019441203237697043,
+      "peak_mps": 0.0009889115526695337,
+      "building_clearance_m": 0.0019046650861277382,
+      "height_min_m": 1.7598811885894814e-06,
+      "height_max_m": 2.824694302384542e-10,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "eligible_ids": [
+      "S8C_A_w6to4_v4_r1_z2_trial01",
+      "S8C_A_w6to4_v4_r1_z2_trial02",
+      "S8C_A_w6to4_v4_r1_z2_trial03"
+    ]
+  },
+  {
+    "group": "S9A",
+    "description": "6 m左转 2 m/s",
+    "stage": 9,
+    "records": 3,
+    "eligible_n": 3,
+    "passed": 3,
+    "record_pass": 3,
+    "means": {
+      "stop_s": 26.33340040842692,
+      "stop_error_cm": 0.7770254774123417,
+      "peak_mps": 2.061330316751811,
+      "building_clearance_m": 1.4483327949275036,
+      "height_min_m": 1.9962885851206933,
+      "height_max_m": 2.0079999138425144,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "sd": {
+      "stop_s": 0.020934869787384534,
+      "stop_error_cm": 0.0485128589680823,
+      "peak_mps": 0.00034497997725412883,
+      "building_clearance_m": 0.003815722811913472,
+      "height_min_m": 7.142703073357114e-05,
+      "height_max_m": 1.6691483088582408e-10,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "eligible_ids": [
+      "S9A_L_w6_v2_r1_z2_trial01",
+      "S9A_L_w6_v2_r1_z2_trial02",
+      "S9A_L_w6_v2_r1_z2_trial03"
+    ]
+  },
+  {
+    "group": "S9B",
+    "description": "6 m左转 3 m/s",
+    "stage": 9,
+    "records": 3,
+    "eligible_n": 3,
+    "passed": 3,
+    "record_pass": 3,
+    "means": {
+      "stop_s": 18.09338688850403,
+      "stop_error_cm": 1.8418649493375463,
+      "peak_mps": 3.083242457683859,
+      "building_clearance_m": 1.4543240370933594,
+      "height_min_m": 1.9979456523309649,
+      "height_max_m": 2.007999914110775,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "sd": {
+      "stop_s": 0.005720228865332777,
+      "stop_error_cm": 0.016774099614911903,
+      "peak_mps": 0.0007769999349773386,
+      "building_clearance_m": 0.002313935390176237,
+      "height_min_m": 0.0001437466524563147,
+      "height_max_m": 6.398780031859643e-10,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "eligible_ids": [
+      "S9B_L_w6_v3_r1_z2_trial01",
+      "S9B_L_w6_v3_r1_z2_trial02",
+      "S9B_L_w6_v3_r1_z2_trial03"
+    ]
+  },
+  {
+    "group": "S9C",
+    "description": "6 m左转 4 m/s",
+    "stage": 9,
+    "records": 3,
+    "eligible_n": 3,
+    "passed": 3,
+    "record_pass": 3,
+    "means": {
+      "stop_s": 14.493470986684164,
+      "stop_error_cm": 1.9366843504317308,
+      "peak_mps": 4.088753219359013,
+      "building_clearance_m": 1.4441426936559913,
+      "height_min_m": 1.9952424098805204,
+      "height_max_m": 2.0079999133409934,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "sd": {
+      "stop_s": 0.09443254293277616,
+      "stop_error_cm": 0.12871122573276028,
+      "peak_mps": 0.0025755598473061027,
+      "building_clearance_m": 0.0037350118852489595,
+      "height_min_m": 2.5969497422108266e-05,
+      "height_max_m": 4.3069007583499154e-10,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "eligible_ids": [
+      "S9C_L_w6_v4_r1_z2_trial01",
+      "S9C_L_w6_v4_r1_z2_trial02",
+      "S9C_L_w6_v4_r1_z2_trial03"
+    ]
+  },
+  {
+    "group": "S10A",
+    "description": "4 m左转 初始失败",
+    "stage": 10,
+    "records": 1,
+    "eligible_n": 0,
+    "passed": 0,
+    "record_pass": 0,
+    "means": {
+      "stop_s": null,
+      "stop_error_cm": null,
+      "peak_mps": null,
+      "building_clearance_m": null,
+      "height_min_m": null,
+      "height_max_m": null,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "sd": {
+      "stop_s": null,
+      "stop_error_cm": null,
+      "peak_mps": null,
+      "building_clearance_m": null,
+      "height_min_m": null,
+      "height_max_m": null,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "eligible_ids": []
+  },
+  {
+    "group": "S10B",
+    "description": "4 m左转 7 m前视",
+    "stage": 10,
+    "records": 3,
+    "eligible_n": 2,
+    "passed": 0,
+    "record_pass": 0,
+    "means": {
+      "stop_s": 35.38501799106598,
+      "stop_error_cm": 0.714092593137616,
+      "peak_mps": 1.6458142620384422,
+      "building_clearance_m": 1.062609695172752,
+      "height_min_m": 1.9995944176910725,
+      "height_max_m": 2.0079999138825535,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "sd": {
+      "stop_s": 0.0070400409878656955,
+      "stop_error_cm": 0.0028669348356939574,
+      "peak_mps": 0.0009951468611802746,
+      "building_clearance_m": 0.00495959292394015,
+      "height_min_m": 6.569292664163213e-07,
+      "height_max_m": 1.9095464482512074e-12,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "eligible_ids": [
+      "S10B_L_w4_v2_r1_z2_trial01",
+      "S10B_L_w4_v2_r1_z2_trial02"
+    ]
+  },
+  {
+    "group": "S10B_brake",
+    "description": "故障制动诊断",
+    "stage": 10,
+    "records": 1,
+    "eligible_n": 0,
+    "passed": 0,
+    "record_pass": 0,
+    "means": {
+      "stop_s": null,
+      "stop_error_cm": null,
+      "peak_mps": null,
+      "building_clearance_m": null,
+      "height_min_m": null,
+      "height_max_m": null,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "sd": {
+      "stop_s": null,
+      "stop_error_cm": null,
+      "peak_mps": null,
+      "building_clearance_m": null,
+      "height_min_m": null,
+      "height_max_m": null,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "eligible_ids": []
+  },
+  {
+    "group": "S10C",
+    "description": "4 m左转 10 m前视 2 m/s",
+    "stage": 10,
+    "records": 3,
+    "eligible_n": 3,
+    "passed": 3,
+    "record_pass": 3,
+    "means": {
+      "stop_s": 28.213396072387695,
+      "stop_error_cm": 0.8544405728355731,
+      "peak_mps": 2.1058020954721632,
+      "building_clearance_m": 1.4229838114446196,
+      "height_min_m": 1.9968688726636095,
+      "height_max_m": 2.0079999141701865,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "sd": {
+      "stop_s": 0.020727193427107556,
+      "stop_error_cm": 0.028863911062429366,
+      "peak_mps": 0.0013285348352630637,
+      "building_clearance_m": 0.006764431166881818,
+      "height_min_m": 0.0008633824848725105,
+      "height_max_m": 1.4232798499338117e-10,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "eligible_ids": [
+      "S10C_L_w4_v2_r1_z2_trial01",
+      "S10C_L_w4_v2_r1_z2_trial02",
+      "S10C_L_w4_v2_r1_z2_trial03"
+    ]
+  },
+  {
+    "group": "S10D",
+    "description": "4 m左转 3 m/s",
+    "stage": 10,
+    "records": 3,
+    "eligible_n": 3,
+    "passed": 3,
+    "record_pass": 3,
+    "means": {
+      "stop_s": 20.573659499486286,
+      "stop_error_cm": 1.8714394023927887,
+      "peak_mps": 3.0555482368689453,
+      "building_clearance_m": 1.3916273586565726,
+      "height_min_m": 1.9978158560507715,
+      "height_max_m": 2.00799991372235,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "sd": {
+      "stop_s": 0.051306272638540415,
+      "stop_error_cm": 0.08652772578009812,
+      "peak_mps": 0.004412010601095817,
+      "building_clearance_m": 0.0003188951313422973,
+      "height_min_m": 1.074041919033323e-05,
+      "height_max_m": 1.6117075022317096e-10,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "eligible_ids": [
+      "S10D_L_w4_v3_r1_z2_trial01",
+      "S10D_L_w4_v3_r1_z2_trial02",
+      "S10D_L_w4_v3_r1_z2_trial03"
+    ]
+  },
+  {
+    "group": "S10E",
+    "description": "4 m左转 4 m/s基准",
+    "stage": 10,
+    "records": 3,
+    "eligible_n": 3,
+    "passed": 3,
+    "record_pass": 3,
+    "means": {
+      "stop_s": 16.35335914293925,
+      "stop_error_cm": 1.884378157614141,
+      "peak_mps": 4.077091799134511,
+      "building_clearance_m": 1.3286079605811616,
+      "height_min_m": 1.9937826556832698,
+      "height_max_m": 2.00799991356367,
+      "entry_speed": 3.6644172857303796,
+      "turn_speed": 2.9186898642186674,
+      "exit_speed": 3.838617263819395,
+      "turn_clearance": 1.3286079605811616
+    },
+    "sd": {
+      "stop_s": 0.015240262320243293,
+      "stop_error_cm": 0.024492186431007767,
+      "peak_mps": 0.006047796463003946,
+      "building_clearance_m": 0.01489662232332981,
+      "height_min_m": 0.0001239377360803271,
+      "height_max_m": 3.0941836773577405e-10,
+      "entry_speed": 0.008452559064000257,
+      "turn_speed": 0.004398707086054525,
+      "exit_speed": 0.003919014301205499,
+      "turn_clearance": 0.01489662232332981
+    },
+    "eligible_ids": [
+      "S10E_L_w4_v4_r1_z2_trial01",
+      "S10E_L_w4_v4_r1_z2_trial02",
+      "S10E_L_w4_v4_r1_z2_trial03"
+    ]
+  },
+  {
+    "group": "S11A",
+    "description": "左转净空调速",
+    "stage": 11,
+    "records": 3,
+    "eligible_n": 3,
+    "passed": 3,
+    "record_pass": 3,
+    "means": {
+      "stop_s": 16.686972618103027,
+      "stop_error_cm": 1.8107821086195244,
+      "peak_mps": 4.033132031653625,
+      "building_clearance_m": 1.411292685206779,
+      "height_min_m": 1.9952740222231036,
+      "height_max_m": 2.0079999133674704,
+      "entry_speed": 3.658976567962034,
+      "turn_speed": 2.719982219268921,
+      "exit_speed": 3.638913072412472,
+      "turn_clearance": 1.4208414207970304
+    },
+    "sd": {
+      "stop_s": 0.020445158262922588,
+      "stop_error_cm": 0.043970992987203444,
+      "peak_mps": 0.001583022957674305,
+      "building_clearance_m": 0.012780151820308545,
+      "height_min_m": 0.0005939036107460439,
+      "height_max_m": 5.695880413166487e-10,
+      "entry_speed": 0.014889433819675448,
+      "turn_speed": 0.0593505570992565,
+      "exit_speed": 0.0841873957997189,
+      "turn_clearance": 0.005132206810481498
+    },
+    "eligible_ids": [
+      "S11A_L_w4_v4_r1_z2_trial01",
+      "S11A_L_w4_v4_r1_z2_trial02",
+      "S11A_L_w4_v4_r1_z2_trial03"
+    ]
+  },
+  {
+    "group": "S12A",
+    "description": "右转基准",
+    "stage": 12,
+    "records": 3,
+    "eligible_n": 3,
+    "passed": 3,
+    "record_pass": 3,
+    "means": {
+      "stop_s": 16.166791439056396,
+      "stop_error_cm": 1.8719851277666142,
+      "peak_mps": 4.086715847733367,
+      "building_clearance_m": 1.2063118400977517,
+      "height_min_m": 1.9942822540394085,
+      "height_max_m": 2.007999914060876,
+      "entry_speed": 3.696518559289381,
+      "turn_speed": 2.9765364648911277,
+      "exit_speed": 4.005159343418588,
+      "turn_clearance": 1.360900064700872
+    },
+    "sd": {
+      "stop_s": 0.022759937733791313,
+      "stop_error_cm": 0.052760455050916893,
+      "peak_mps": 0.006404264804130806,
+      "building_clearance_m": 0.006035703209388601,
+      "height_min_m": 0.00011488966748600824,
+      "height_max_m": 7.024281543907872e-10,
+      "entry_speed": 0.011527229694958032,
+      "turn_speed": 0.008168079211906038,
+      "exit_speed": 0.0011855538997023248,
+      "turn_clearance": 0.005294732188793593
+    },
+    "eligible_ids": [
+      "S12A_R_w4_v4_r1_z2_trial01",
+      "S12A_R_w4_v4_r1_z2_trial02",
+      "S12A_R_w4_v4_r1_z2_trial03"
+    ]
+  },
+  {
+    "group": "S12B",
+    "description": "右转净空调速",
+    "stage": 12,
+    "records": 3,
+    "eligible_n": 3,
+    "passed": 3,
+    "record_pass": 3,
+    "means": {
+      "stop_s": 17.729992071787517,
+      "stop_error_cm": 1.84102466682801,
+      "peak_mps": 3.829902099971895,
+      "building_clearance_m": 1.1931691024616768,
+      "height_min_m": 1.9979468812631924,
+      "height_max_m": 2.007999913348561,
+      "entry_speed": 3.6650291091923415,
+      "turn_speed": 2.3118282202617526,
+      "exit_speed": 3.251416146829658,
+      "turn_clearance": 1.386700784311546
+    },
+    "sd": {
+      "stop_s": 0.01004052560827316,
+      "stop_error_cm": 0.04574424058569327,
+      "peak_mps": 0.019454296592067304,
+      "building_clearance_m": 0.006947017944026725,
+      "height_min_m": 4.3214439866503495e-05,
+      "height_max_m": 9.744173337635505e-10,
+      "entry_speed": 0.021447756716700267,
+      "turn_speed": 0.0021350516192310746,
+      "exit_speed": 0.005691839906678465,
+      "turn_clearance": 0.0037300305785524695
+    },
+    "eligible_ids": [
+      "S12B_R_w4_v4_r1_z2_trial01",
+      "S12B_R_w4_v4_r1_z2_trial02",
+      "S12B_R_w4_v4_r1_z2_trial03"
+    ]
+  },
+  {
+    "group": "S13D",
+    "description": "右转候选拒绝诊断",
+    "stage": 13,
+    "records": 1,
+    "eligible_n": 0,
+    "passed": 0,
+    "record_pass": 1,
+    "means": {
+      "stop_s": null,
+      "stop_error_cm": null,
+      "peak_mps": null,
+      "building_clearance_m": null,
+      "height_min_m": null,
+      "height_max_m": null,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "sd": {
+      "stop_s": null,
+      "stop_error_cm": null,
+      "peak_mps": null,
+      "building_clearance_m": null,
+      "height_min_m": null,
+      "height_max_m": null,
+      "entry_speed": null,
+      "turn_speed": null,
+      "exit_speed": null,
+      "turn_clearance": null
+    },
+    "eligible_ids": []
+  }
+]

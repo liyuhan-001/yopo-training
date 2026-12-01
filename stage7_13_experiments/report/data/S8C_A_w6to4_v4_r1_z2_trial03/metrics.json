@@ -1,0 +1,203 @@
+{
+  "run_id": "S8C_A_w6to4_v4_r1_z2_trial03",
+  "finish_reason": "post_entry_window_complete",
+  "command_speed_mps": 4.0,
+  "planner_entry_radius_m": 1.0,
+  "evaluation_radius_m": 1,
+  "stop_speed_mps": 0.3,
+  "hold_seconds": 1,
+  "entered_goal_region": true,
+  "first_entry_s": 8.870616912841797,
+  "speed_at_entry_mps": 1.5865153160739043,
+  "entry_error_m": 0.9856772539958656,
+  "observed_seconds": 18.870617151260376,
+  "observed_post_entry_seconds": 10.000000238418579,
+  "peak_speed_mps": 4.013380545943894,
+  "minimum_goal_error_m": 7.876110142015239e-08,
+  "end_of_window_goal_error_m": 8.16356117183319e-08,
+  "end_of_window_speed_mps": 1.4554914886981719e-08,
+  "observed_path_m": 30.05036490277519,
+  "observed_post_entry_path_m": 0.9972198067545915,
+  "max_goal_plane_overshoot_m": 0.0009588642996630062,
+  "left_goal_region_after_entry": false,
+  "first_speed_hold_after_entry": {
+    "hold_start_s": 9.880687236785889,
+    "confirmed_s": 10.890692949295044,
+    "error_at_confirmation_m": 0.019775930382493635
+  },
+  "first_position_and_speed_hold_after_entry": {
+    "hold_start_s": 9.880687236785889,
+    "confirmed_s": 10.890692949295044,
+    "error_at_confirmation_m": 0.019775930382493635
+  },
+  "speed_settled_at_end_of_window": true,
+  "position_and_speed_satisfied_at_end": true,
+  "max_odom_gap_s": 0.010409116744995117,
+  "gap_over_0_2s": false,
+  "collision_status": "no_contact_on_evaluated_piecewise_linear_path",
+  "interpretation": "Task success is limited to this assumed sphere, fixed scene, recorded time window, piecewise-linear path and fixed 1m/0.3mps/1s end evaluation. It does not prove physical crash-free flight or exact inter-sample motion. Terminal v1 uses a known fixed map and existing position controller; not a general learned navigation result. S8 additionally requires recorded center height within 2 +/- 0.30 m throughout. Known fixed-map height projection, not a general urban-flight policy. S8 uses a known stepped 6/5/4 m corridor at fixed 4 m/s; no clearance-adaptive speed policy. Cruise evidence requires >=3.6 m/s for 1 s.",
+  "collision_detected": false,
+  "first_contact": null,
+  "minimum_building_clearance_m": 1.2580875785368937,
+  "minimum_obstacle_clearance_m": 1.2580875785368937,
+  "max_geometry_odom_gap_s": 0.010409116744995117,
+  "geometry_coverage_valid": true,
+  "outside_evaluation_domain": false,
+  "route_corridor_respected": true,
+  "route_gates_crossed": [
+    10,
+    20
+  ],
+  "route_completed": true,
+  "body_radius_m": 0.35,
+  "collision_model": "Assumed sphere vs solid AABBs and ground; straight segments between odometry samples; no impact physics",
+  "data_valid": true,
+  "task_success": true,
+  "variant": "S8C_narrow4_v1_known_map",
+  "terminal_control_complete": true,
+  "bag_finalized": true,
+  "terminal_plan": {
+    "start_ros_time": 1793359871.2915573,
+    "start_position": [
+      18.02410988137321,
+      -0.23470442927277765,
+      1.9999703651083804
+    ],
+    "start_velocity": [
+      3.9795361144899393,
+      0.32944432385004496,
+      -0.0005383133336002591
+    ],
+    "start_acceleration": [
+      -0.002968602237589152,
+      0.06399284623119487,
+      0.0013857948128244994
+    ],
+    "planning_ms": 1.0648020000871838,
+    "duration_s": 5.0,
+    "coefficients": [
+      [
+        18.02410988137321,
+        -0.23470442927277765,
+        1.9999703651083804
+      ],
+      [
+        3.9795361144899393,
+        0.32944432385004496,
+        -0.0005383133336002591
+      ],
+      [
+        -0.001484301118794576,
+        0.03199642311559744,
+        0.0006928974064122497
+      ],
+      [
+        0.0038731226838345095,
+        -0.079488137251547,
+        -0.00028417245245371785
+      ],
+      [
+        -0.03290916765394218,
+        0.01929110119772789,
+        4.7984398020182446e-05
+      ],
+      [
+        0.0039038100871620833,
+        -0.0013866716352012609,
+        -2.902376258107079e-06
+      ]
+    ],
+    "reference_bounds": {
+      "speed": 3.9932338696139804,
+      "acceleration": 1.4218655450595155,
+      "jerk": 1.9449682723839645
+    }
+  },
+  "terminal_settings": {
+    "version": "terminal_narrow4_v1",
+    "scene_sha256": "282a21a2b9b94337153a40e235e48d2b32f73c5b9afff560091c42f40af2f231",
+    "cruise_speed_mps": 4.0,
+    "trigger_distance_m": 12.0,
+    "start_x_min_m": 18.0,
+    "body_radius_m": 0.35,
+    "extra_clearance_m": 0.3,
+    "max_speed_mps": 4.2,
+    "max_accel_mps2": 2.6666666666666665,
+    "max_jerk_mps3": 2.0,
+    "curve_step_s": 0.05,
+    "durations_s": [
+      5.0,
+      5.25,
+      5.5,
+      5.75,
+      6.0,
+      6.25,
+      6.5,
+      6.75,
+      7.0,
+      7.25,
+      7.5,
+      7.75,
+      8.0,
+      8.25,
+      8.5,
+      8.75,
+      9.0,
+      9.25,
+      9.5,
+      9.75,
+      10.0,
+      10.25,
+      10.5,
+      10.75,
+      11.0,
+      11.25,
+      11.5,
+      11.75,
+      12.0,
+      12.25,
+      12.5,
+      12.75,
+      13.0,
+      13.25,
+      13.5,
+      13.75,
+      14.0
+    ],
+    "demonstrated_speed_mps": 3.6,
+    "demonstrated_duration_s": 1.0,
+    "max_cruise_actual_speed_mps": 4.4
+  },
+  "arrival_and_hold_success": true,
+  "height_band_satisfied": true,
+  "height_observed_seconds": 18.870617151260376,
+  "height_max_error_m": 0.007999913748305776,
+  "height_rmse_m": 0.001646354862663799,
+  "height_outside_seconds": 0.0,
+  "height_min_m": 1.999304566526905,
+  "height_max_m": 2.0079999137483058,
+  "height_settings": {
+    "version": "narrow_height_v1",
+    "target_m": 2.0,
+    "tolerance_m": 0.3,
+    "max_vertical_speed_mps": 0.5,
+    "max_vertical_accel_mps2": 0.6666666666666666,
+    "max_vertical_jerk_mps3": 2.0,
+    "curve_step_s": 0.05,
+    "max_cruise_reference_age_s": 0.25,
+    "body_radius_m": 0.35,
+    "tracking_margin_m": 0.3,
+    "scene_sha256": "282a21a2b9b94337153a40e235e48d2b32f73c5b9afff560091c42f40af2f231"
+  },
+  "height_projection_recorded": true,
+  "height_evidence": {
+    "accepted": 181,
+    "rejected": 0
+  },
+  "navigation_success": true,
+  "speed_target_demonstrated": true,
+  "cruise_fastest_interval_s": 3.8800039291381836,
+  "cruise_peak_speed_mps": 4.013380545943894,
+  "speed_threshold_mps": 3.6,
+  "narrow4_settings_verified": true
+}

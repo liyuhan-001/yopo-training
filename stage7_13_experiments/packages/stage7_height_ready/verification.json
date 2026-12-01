@@ -1,0 +1,22 @@
+{
+  "version": "height_v1",
+  "review_date": "2026-10-22",
+  "local_tests_passed": 20,
+  "test_suites": {
+    "work/test_height.py": 16,
+    "work/test_height_install_run.py": 4
+  },
+  "python_3_8_syntax_checked": true,
+  "original_s7b_payload_unchanged": true,
+  "ros_supervisor_tests": "mocked processes; verifies recorder closes before planner and incomplete bag is rejected",
+  "feedback_test": "ideal acceleration integration only, not rigid-body ROS simulation",
+  "ubuntu_ros_runtime_verified": false,
+  "real_flight_verified": false,
+  "first_ubuntu_run": {
+    "repeat": 1,
+    "speed_mps": 2,
+    "goal_radius_m": 1,
+    "center_height_m": 2,
+    "height_tolerance_m": 0.3
+  }
+}

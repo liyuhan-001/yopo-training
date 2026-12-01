@@ -1,0 +1,29 @@
+{
+  "version": "speed4_v1",
+  "date_local": "2026-10-28",
+  "baseline": "S7D_speed3_v1_known_map; three verified simulation repeats",
+  "offline_checks_passed": 22,
+  "test_commands": [
+    "python work/test_speed4.py",
+    "python work/test_speed4_install_run.py"
+  ],
+  "test_scope": {
+    "policy_runtime_analysis_tests": 18,
+    "installation_supervisor_tests": 4,
+    "terminal_initial_state_grid_cases": 216,
+    "synthetic_time_scaled_prior_handoffs": 3,
+    "source_python_3_8_grammar_checked": true,
+    "baseline_files_preserved_in_install_fixture": true,
+    "terminal_curve_boundaries_and_dense_bounds": true,
+    "full_curve_height_geometry_checks": true,
+    "shortened_cruise_horizon_checked": true,
+    "terminal_hold_control_mode_checked": true,
+    "fault_paths_checked": true,
+    "speed_evidence_threshold_checked": true,
+    "bag_closed_before_planner_stopped": true,
+    "unfinalized_bag_preserved_and_rejected": true
+  },
+  "runtime_ros_verified": false,
+  "physical_flight_verified": false,
+  "note": "Offline numerical and mocked-interface checks only. Synthetic time-scaled previous states are feasibility fixtures, not predictions of 4 m/s network outputs or physical dynamics. First Ubuntu flight remains a diagnostic."
+}

@@ -1,0 +1,28 @@
+{
+  "version": "speed3_v1",
+  "date_local": "2026-10-27",
+  "baseline": "S7C_height_v1_known_map, three received successful repetitions",
+  "offline_checks_passed": 22,
+  "test_commands": [
+    "python work/test_speed3.py",
+    "python work/test_speed3_install_run.py"
+  ],
+  "test_scope": {
+    "policy_runtime_analysis_tests": 18,
+    "installation_supervisor_tests": 4,
+    "terminal_initial_state_grid_cases": 108,
+    "synthetic_time_scaled_prior_handoffs": 3,
+    "full_reference_boundary_derivative_height_geometry_checks": true,
+    "shortened_height_projection_horizon": true,
+    "terminal_hold_command_modes": true,
+    "failure_paths_preserve_diagnostics": true,
+    "bag_closed_before_planner_stopped": true,
+    "unfinished_bag_retained_and_rejected": true,
+    "same_version_install_idempotent": true,
+    "baseline_files_preserved_in_install_fixture": true,
+    "python_3_8_grammar_checked": true
+  },
+  "runtime_ros_verified": false,
+  "physical_flight_verified": false,
+  "note": "Offline tests use numerical calculations and mocked ROS/process interfaces. The first Ubuntu run is a diagnostic; neither success nor physical tracking is claimed. Baseline S7C source files are unchanged."
+}

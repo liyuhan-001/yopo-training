@@ -1,0 +1,166 @@
+{
+  "scene_id": "S8_A_step_w6_w5_w4_h8_v1",
+  "frame": "world",
+  "resolution_m": 0.1,
+  "start": [
+    0,
+    0,
+    2
+  ],
+  "goal": [
+    30,
+    0,
+    2
+  ],
+  "map_size_m": [
+    100,
+    60,
+    15
+  ],
+  "ground_z_m": 0,
+  "evaluation_domain": {
+    "min": [
+      -4,
+      -12,
+      0
+    ],
+    "max": [
+      34,
+      12,
+      6
+    ]
+  },
+  "route": {
+    "x_range": [
+      5,
+      25
+    ],
+    "y_range": [
+      -3,
+      3
+    ],
+    "body_z_range": [
+      0.5,
+      4.0
+    ],
+    "gates_x": [
+      10,
+      20
+    ],
+    "segments": [
+      {
+        "x_range": [
+          5,
+          14
+        ],
+        "y_range": [
+          -3,
+          3
+        ]
+      },
+      {
+        "x_range": [
+          14,
+          16
+        ],
+        "y_range": [
+          -2.5,
+          2.5
+        ]
+      },
+      {
+        "x_range": [
+          16,
+          25
+        ],
+        "y_range": [
+          -2,
+          2
+        ]
+      }
+    ]
+  },
+  "default_body_radius_m": 0.35,
+  "body_model_note": "Assumed spherical proxy, NOT a measured vehicle dimension. Calibrate before physical-size claims.",
+  "max_valid_odom_gap_s": 0.05,
+  "buildings": [
+    {
+      "id": "north_1",
+      "min": [
+        5,
+        3,
+        0
+      ],
+      "max": [
+        14,
+        9,
+        8
+      ]
+    },
+    {
+      "id": "south_1",
+      "min": [
+        5,
+        -9,
+        0
+      ],
+      "max": [
+        14,
+        -3,
+        8
+      ]
+    },
+    {
+      "id": "north_2",
+      "min": [
+        14,
+        2.5,
+        0
+      ],
+      "max": [
+        16,
+        9,
+        8
+      ]
+    },
+    {
+      "id": "south_2",
+      "min": [
+        14,
+        -9,
+        0
+      ],
+      "max": [
+        16,
+        -2.5,
+        8
+      ]
+    },
+    {
+      "id": "north_3",
+      "min": [
+        16,
+        2,
+        0
+      ],
+      "max": [
+        25,
+        9,
+        8
+      ]
+    },
+    {
+      "id": "south_3",
+      "min": [
+        16,
+        -9,
+        0
+      ],
+      "max": [
+        25,
+        -2,
+        8
+      ]
+    }
+  ]
+}

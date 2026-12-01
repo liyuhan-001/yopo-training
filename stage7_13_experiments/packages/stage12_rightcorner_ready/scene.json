@@ -1,0 +1,126 @@
+{
+  "scene_id": "S12_right_turn_w4_h8_v1",
+  "frame": "world",
+  "resolution_m": 0.1,
+  "start": [
+    0,
+    0,
+    2
+  ],
+  "goal": [
+    20,
+    -25,
+    2
+  ],
+  "map_size_m": [
+    100,
+    60,
+    15
+  ],
+  "ground_z_m": 0,
+  "evaluation_domain": {
+    "min": [
+      -4,
+      -29,
+      0
+    ],
+    "max": [
+      30,
+      10,
+      6
+    ]
+  },
+  "route": {
+    "body_z_range": [
+      0.5,
+      4
+    ],
+    "rectangles": [
+      {
+        "min": [
+          -4,
+          -2
+        ],
+        "max": [
+          22,
+          2
+        ]
+      },
+      {
+        "min": [
+          18,
+          -29
+        ],
+        "max": [
+          22,
+          2
+        ]
+      }
+    ],
+    "gates": [
+      {
+        "id": "approach_x10",
+        "axis": 0,
+        "value": 10,
+        "other_range": [
+          -2,
+          2
+        ]
+      },
+      {
+        "id": "exit_y_minus10",
+        "axis": 1,
+        "value": -10,
+        "other_range": [
+          18,
+          22
+        ]
+      }
+    ],
+    "note": "Conservative body-eroded rectangle union, with ordered forward gates. Start/goal included; no waypoints are sent."
+  },
+  "default_body_radius_m": 0.35,
+  "body_model_note": "Assumed spherical proxy, NOT a measured vehicle dimension. Calibrate before physical-size claims.",
+  "max_valid_odom_gap_s": 0.05,
+  "buildings": [
+    {
+      "id": "inner_building",
+      "min": [
+        5,
+        -20,
+        0
+      ],
+      "max": [
+        18,
+        -2,
+        8
+      ]
+    },
+    {
+      "id": "north_building",
+      "min": [
+        5,
+        2,
+        0
+      ],
+      "max": [
+        22,
+        9,
+        8
+      ]
+    },
+    {
+      "id": "east_building",
+      "min": [
+        22,
+        -20,
+        0
+      ],
+      "max": [
+        29,
+        2,
+        8
+      ]
+    }
+  ]
+}

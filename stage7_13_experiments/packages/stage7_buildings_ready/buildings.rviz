@@ -1,0 +1,57 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz/Grid
+      Name: Ground grid
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 60
+      Reference Frame: world
+    - Class: rviz/MarkerArray
+      Name: Fixed buildings
+      Enabled: true
+      Marker Topic: /stage7/buildings
+      Queue Size: 10
+    - Class: rviz/Marker
+      Name: Assumed body sphere
+      Enabled: true
+      Marker Topic: /stage7/vehicle
+      Queue Size: 10
+    - Class: rviz/Marker
+      Name: Actual flown path
+      Enabled: true
+      Marker Topic: /stage7/actual_path
+      Queue Size: 10
+    - Class: rviz/Image
+      Name: Rendered depth
+      Enabled: true
+      Image Topic: /depth_image
+      Transport Hint: raw
+      Normalize Range: true
+      Queue Size: 2
+  Enabled: true
+  Global Options:
+    Background Color: 38; 42; 48
+    Fixed Frame: world
+    Frame Rate: 30
+  Tools:
+    - Class: rviz/Interact
+    - Class: rviz/MoveCamera
+    - Class: rviz/Select
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Distance: 45
+      Focal Point:
+        X: 15
+        Y: 0
+        Z: 2
+      Pitch: 0.8
+      Yaw: 4.1
+      Target Frame: world
+Window Geometry:
+  Width: 1280
+  Height: 800

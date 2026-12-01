@@ -1,0 +1,134 @@
+{
+  "run_id": "S7B_A_w6_v2_r1_trial03",
+  "finish_reason": "post_entry_window_complete",
+  "command_speed_mps": 2.0,
+  "planner_entry_radius_m": 1.0,
+  "evaluation_radius_m": 1,
+  "stop_speed_mps": 0.3,
+  "hold_seconds": 1,
+  "entered_goal_region": true,
+  "first_entry_s": 17.28000807762146,
+  "speed_at_entry_mps": 1.074151381597323,
+  "entry_error_m": 0.9913994256026831,
+  "observed_seconds": 27.290003538131714,
+  "observed_post_entry_seconds": 10.009995460510254,
+  "peak_speed_mps": 2.017091562061063,
+  "minimum_goal_error_m": 3.26205545468752e-08,
+  "end_of_window_goal_error_m": 8.135946853757576e-08,
+  "end_of_window_speed_mps": 9.664905947884194e-09,
+  "observed_path_m": 30.362213589012192,
+  "observed_post_entry_path_m": 1.0007591273598804,
+  "max_goal_plane_overshoot_m": 0.0003555484511548725,
+  "left_goal_region_after_entry": false,
+  "first_speed_hold_after_entry": {
+    "hold_start_s": 18.58000612258911,
+    "confirmed_s": 19.580007314682007,
+    "error_at_confirmation_m": 0.008918416843940772
+  },
+  "first_position_and_speed_hold_after_entry": {
+    "hold_start_s": 18.58000612258911,
+    "confirmed_s": 19.580007314682007,
+    "error_at_confirmation_m": 0.008918416843940772
+  },
+  "speed_settled_at_end_of_window": true,
+  "position_and_speed_satisfied_at_end": true,
+  "max_odom_gap_s": 0.01015615463256836,
+  "gap_over_0_2s": false,
+  "collision_status": "no_contact_on_evaluated_piecewise_linear_path",
+  "interpretation": "Task success is limited to this assumed sphere, fixed scene, recorded time window, piecewise-linear path and fixed 1m/0.3mps/1s end evaluation. It does not prove physical crash-free flight or exact inter-sample motion. Terminal v1 uses a known fixed map and existing position controller; not a general learned navigation result.",
+  "collision_detected": false,
+  "first_contact": null,
+  "minimum_building_clearance_m": 2.1683695617007634,
+  "minimum_obstacle_clearance_m": 1.6499776771084047,
+  "max_geometry_odom_gap_s": 0.01015615463256836,
+  "geometry_coverage_valid": true,
+  "outside_evaluation_domain": false,
+  "route_corridor_respected": true,
+  "route_gates_crossed": [
+    10,
+    20
+  ],
+  "route_completed": true,
+  "body_radius_m": 0.35,
+  "collision_model": "Assumed sphere vs solid AABBs and ground; straight segments between odometry samples; no impact physics",
+  "data_valid": true,
+  "task_success": true,
+  "variant": "S7B_terminal_v1_known_map",
+  "terminal_control_complete": true,
+  "bag_finalized": true,
+  "terminal_plan": {
+    "start_ros_time": 1792671927.7166572,
+    "start_position": [
+      25.711253867231235,
+      -0.10614977203899248,
+      3.105713990389201
+    ],
+    "start_velocity": [
+      1.8529641431791546,
+      0.16781413255598046,
+      0.09906920262440334
+    ],
+    "duration_s": 4.5,
+    "coefficients": [
+      [
+        25.711253867231235,
+        -0.10614977203899248,
+        3.105713990389201
+      ],
+      [
+        1.8529641431791546,
+        0.16781413255598046,
+        0.09906920262440334
+      ],
+      [
+        -0.07224821330041692,
+        0.010283304984959244,
+        0.01246476870558573
+      ],
+      [
+        -0.030216642854860934,
+        -0.04492943359624496,
+        -0.15900403921662803
+      ],
+      [
+        -0.004910377796268198,
+        0.012373169868658275,
+        0.05099085102680899
+      ],
+      [
+        0.001181655741111249,
+        -0.0009954195780275802,
+        -0.004456843499630617
+      ]
+    ],
+    "reference_bounds": {
+      "speed": 1.8631834064046968,
+      "acceleration": 0.6397486670642085,
+      "jerk": 1.1348351428594006
+    }
+  },
+  "terminal_settings": {
+    "version": "terminal_v1",
+    "scene_sha256": "97c043da275bfd73311ec00f4adabbf8c6e6eab1bbf799053f1a0ea80a88933d",
+    "trigger_distance_m": 5.0,
+    "start_x_min_m": 25.7,
+    "body_radius_m": 0.35,
+    "extra_clearance_m": 0.3,
+    "max_speed_mps": 2.1,
+    "max_accel_mps2": 0.6666666666666666,
+    "max_jerk_mps3": 2.0,
+    "curve_step_s": 0.05,
+    "durations_s": [
+      3.5,
+      4.0,
+      4.5,
+      5.0,
+      5.5,
+      6.0,
+      6.5,
+      7.0,
+      7.5,
+      8.0
+    ]
+  }
+}

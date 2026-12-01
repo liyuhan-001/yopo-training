@@ -1,0 +1,160 @@
+{
+  "run_id": "S7C_A_w6_v2_r1_z2_trial02",
+  "finish_reason": "post_entry_window_complete",
+  "command_speed_mps": 2.0,
+  "planner_entry_radius_m": 1.0,
+  "evaluation_radius_m": 1,
+  "stop_speed_mps": 0.3,
+  "hold_seconds": 1,
+  "entered_goal_region": true,
+  "first_entry_s": 17.24992561340332,
+  "speed_at_entry_mps": 1.057955831493406,
+  "entry_error_m": 0.9986164383393609,
+  "observed_seconds": 27.24999713897705,
+  "observed_post_entry_seconds": 10.00007152557373,
+  "peak_speed_mps": 1.9971739793770282,
+  "minimum_goal_error_m": 7.761047338337197e-08,
+  "end_of_window_goal_error_m": 8.188872372909328e-08,
+  "end_of_window_speed_mps": 1.931994342513549e-08,
+  "observed_path_m": 30.02600286305682,
+  "observed_post_entry_path_m": 1.0030380276474504,
+  "max_goal_plane_overshoot_m": 0.0003837154553774953,
+  "left_goal_region_after_entry": false,
+  "first_speed_hold_after_entry": {
+    "hold_start_s": 18.569963455200195,
+    "confirmed_s": 19.569968223571777,
+    "error_at_confirmation_m": 0.008088072027988922
+  },
+  "first_position_and_speed_hold_after_entry": {
+    "hold_start_s": 18.569963455200195,
+    "confirmed_s": 19.569968223571777,
+    "error_at_confirmation_m": 0.008088072027988922
+  },
+  "speed_settled_at_end_of_window": true,
+  "position_and_speed_satisfied_at_end": true,
+  "max_odom_gap_s": 0.010787010192871094,
+  "gap_over_0_2s": false,
+  "collision_status": "no_contact_on_evaluated_piecewise_linear_path",
+  "interpretation": "Task success is limited to this assumed sphere, fixed scene, recorded time window, piecewise-linear path and fixed 1m/0.3mps/1s end evaluation. It does not prove physical crash-free flight or exact inter-sample motion. Terminal v1 uses a known fixed map and existing position controller; not a general learned navigation result. S7C additionally requires recorded center height within 2 +/- 0.30 m throughout. Known fixed-map height projection, not a general urban-flight policy.",
+  "collision_detected": false,
+  "first_contact": null,
+  "minimum_building_clearance_m": 2.1765889579851065,
+  "minimum_obstacle_clearance_m": 1.6498813087722453,
+  "max_geometry_odom_gap_s": 0.010787010192871094,
+  "geometry_coverage_valid": true,
+  "outside_evaluation_domain": false,
+  "route_corridor_respected": true,
+  "route_gates_crossed": [
+    10,
+    20
+  ],
+  "route_completed": true,
+  "body_radius_m": 0.35,
+  "collision_model": "Assumed sphere vs solid AABBs and ground; straight segments between odometry samples; no impact physics",
+  "data_valid": true,
+  "task_success": true,
+  "variant": "S7C_height_v1_known_map",
+  "terminal_control_complete": true,
+  "bag_finalized": true,
+  "terminal_plan": {
+    "start_ros_time": 1793093511.665813,
+    "start_position": [
+      25.72597765730483,
+      -0.24046277919598522,
+      2.0000062567844776
+    ],
+    "start_velocity": [
+      1.8281070701016133,
+      0.0802523587947178,
+      1.785412780498952e-05
+    ],
+    "duration_s": 4.5,
+    "coefficients": [
+      [
+        25.72597765730483,
+        -0.24046277919598522,
+        2.0000062567844776
+      ],
+      [
+        1.8281070701016133,
+        0.0802523587947178,
+        1.785412780498952e-05
+      ],
+      [
+        -0.08793467833364196,
+        -0.011081005627236108,
+        -2.6314949660047593e-06
+      ],
+      [
+        -0.014009720241680283,
+        0.009997094061531576,
+        -4.22239754543093e-06
+      ],
+      [
+        -0.00887794500969538,
+        -0.0033922337770084577,
+        1.406461329580325e-06
+      ],
+      [
+        0.0014877763734148853,
+        0.0003163529653806172,
+        -1.2208635359636451e-07
+      ]
+    ],
+    "reference_bounds": {
+      "speed": 1.8298677277788116,
+      "acceleration": 0.5948515374392085,
+      "jerk": 0.7687382800139765
+    }
+  },
+  "terminal_settings": {
+    "version": "terminal_v1",
+    "scene_sha256": "97c043da275bfd73311ec00f4adabbf8c6e6eab1bbf799053f1a0ea80a88933d",
+    "trigger_distance_m": 5.0,
+    "start_x_min_m": 25.7,
+    "body_radius_m": 0.35,
+    "extra_clearance_m": 0.3,
+    "max_speed_mps": 2.1,
+    "max_accel_mps2": 0.6666666666666666,
+    "max_jerk_mps3": 2.0,
+    "curve_step_s": 0.05,
+    "durations_s": [
+      3.5,
+      4.0,
+      4.5,
+      5.0,
+      5.5,
+      6.0,
+      6.5,
+      7.0,
+      7.5,
+      8.0
+    ]
+  },
+  "arrival_and_hold_success": true,
+  "height_band_satisfied": true,
+  "height_observed_seconds": 27.24999713897705,
+  "height_max_error_m": 0.007999913537806158,
+  "height_rmse_m": 0.0019814008425584244,
+  "height_outside_seconds": 0.0,
+  "height_min_m": 1.9998813087722453,
+  "height_max_m": 2.007999913537806,
+  "height_settings": {
+    "version": "height_v1",
+    "target_m": 2.0,
+    "tolerance_m": 0.3,
+    "max_vertical_speed_mps": 0.5,
+    "max_vertical_accel_mps2": 0.6666666666666666,
+    "max_vertical_jerk_mps3": 2.0,
+    "curve_step_s": 0.05,
+    "max_cruise_reference_age_s": 0.25,
+    "body_radius_m": 0.35,
+    "tracking_margin_m": 0.3,
+    "scene_sha256": "97c043da275bfd73311ec00f4adabbf8c6e6eab1bbf799053f1a0ea80a88933d"
+  },
+  "height_projection_recorded": true,
+  "height_evidence": {
+    "accepted": 497,
+    "rejected": 0
+  }
+}

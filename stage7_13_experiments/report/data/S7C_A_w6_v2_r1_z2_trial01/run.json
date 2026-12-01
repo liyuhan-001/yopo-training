@@ -1,0 +1,214 @@
+{
+  "body_radius": 0.35,
+  "run_id": "S7C_A_w6_v2_r1_z2_trial01",
+  "speed": 2.0,
+  "goal_radius": 1.0,
+  "goal": [
+    30,
+    0,
+    2
+  ],
+  "post_seconds": 10.0,
+  "timeout": 120.0,
+  "root": "/home/lyh/YOPO-source",
+  "out_dir": "/home/lyh/YOPO-source/stage7_height_experiment/runs/S7C_A_w6_v2_r1_z2_trial01",
+  "code_dir": "/home/lyh/YOPO-source/YOPO",
+  "files_sha256": {
+    "YOPO/height_logger.py": "6cb93b594de17423486117d31d5e85cf21f22255a7afe12ef6d1da85c80cc519",
+    "YOPO/height_policy.py": "1111cce74273be1a211a955940fa1b1f13d4a3d9a1ed62c2369e941ab3bdb019",
+    "YOPO/test_yopo_height.py": "6a66f778f1761686cf5a1b78ba417a197163272121f783cb93d517e3f529e395",
+    "YOPO/analyze_height.py": "ade92763dfa10ca69421d22278294b7bbdc4907113e0860c9a43144b80dce3d8",
+    "YOPO/terminal_logger.py": "0fd0fdcc172f2c339d522d4554cf3e5668c3335fe43951be6e8609f13947c560",
+    "YOPO/terminal_policy.py": "f06bbfa7dbbe3fb71f0748f33f6dab53a0c83b3fe1fbdb36e11cca9e29b91c94",
+    "YOPO/test_yopo_terminal.py": "16036ffb9e69cb130ce8a278d7b67cf54b2cc892a9507a99d8de8f564944293b",
+    "YOPO/analyze_terminal.py": "ee9222a8a7b54fa0e75bbeb65a87d9c911b0943667a538b55644d75f91457633",
+    "YOPO/stage7_logger.py": "cec20c70494e5e81a5e45dac57a3111192e8f54e912c7aaf2b08547fcd21007e",
+    "YOPO/stage7_geometry.py": "b791c149eba2edd014dcce4b1d8f74b3c952a8c0eb96df0d4e6d85105695b9c8",
+    "YOPO/stage7_scene.json": "94a3d40637d0714e2f2be9c84413643b31e16e88c11921349ab2d207641f3a53",
+    "YOPO/analyze_stage7.py": "8f9d6aec2c363b2a7df3491c79e2b7cb0ef6c626f998e1ca3d8de971e6f40684",
+    "YOPO/test_yopo_stage6.py": "4daa3d53fe6fd225e55b1dfbf17a0d228d734ea1600e10f33b8c5b760879510f",
+    "YOPO/test_yopo_ros.py": "f8b60ced311d220f7bdc8bf3fd7125f42b7d41f2c9d5bdcb64ff673a81891d36",
+    "YOPO/stage6_logger.py": "73a9fb783619bd4b265609b870c617e5ba950916ed54da997606d17c974e3231",
+    "YOPO/analyze_stage6.py": "25d2edee5859aa7de2142d951e4b9669d43003bf901d0a7e6e27eeac38b58a25",
+    "YOPO/config/traj_opt.yaml": "c8dae0ea9b21c60de9abce85e3ceecfbf0e3cf0ef56a5a8afab9743e788dc21f",
+    "YOPO/config/config.py": "1b22373c893701d599f30b5899d460025e8e323e30ee2ab14769912debd39407",
+    "YOPO/policy/primitive.py": "da56da6726dce2271547035e7a687229fc83ba53ad9599658dc42d7819deaebd",
+    "YOPO/policy/state_transform.py": "e542dfc4ca715aeb9d8ca375c373e34d845f901d9bdfeb089600a9865079d48d",
+    "Simulator/src/config/config.yaml": "114769ec4f56e82872857a2c8d51314eb3c813dfed3060fff874afec9ffc7895",
+    "Simulator/src/src/maps.cpp": "ef8c7ea0ac963a2cec122b6ef1be3acfa3dcbbea1798266b978e57e4876ad7ed",
+    "Controller/src/so3_quadrotor_simulator/launch/simulator_attitude_control.launch": "bd3e540ca23d12db6d4f0e17ff05acc47a715e67b855e44a642ba26533d9fc9a",
+    "Controller/src/so3_control/src/NetworkControl.cpp": "26d135db91ab2f30a8bfe9c164cea3c64a4a5080e9124a6b684fe61b6ef2ec96"
+  },
+  "collision_status": "no_contact_on_evaluated_piecewise_linear_path",
+  "scene_sha256": "97c043da275bfd73311ec00f4adabbf8c6e6eab1bbf799053f1a0ea80a88933d",
+  "body_model_note": "Assumed spherical proxy, NOT a measured vehicle dimension. Calibrate before physical-size claims.",
+  "time_definition": "odometry stamps; t0 is last fresh odometry before goal publish",
+  "status": "finished",
+  "scene": "S7_A_straight_w6_h8_v1",
+  "sensor_session": {
+    "id": "36482e31-5e09-49e4-955c-6a7efc106509",
+    "scene_sha256": "97c043da275bfd73311ec00f4adabbf8c6e6eab1bbf799053f1a0ea80a88933d",
+    "body_radius_m": 0.35,
+    "binary": "/home/lyh/YOPO-source/Simulator/devel/lib/sensor_simulator/sensor_simulator_cuda",
+    "binary_sha256": "20608aafd67d8fea7be46242d2db1d63572577d6cd5056b3d85017c1aaece7c9"
+  },
+  "last_scene_check": {
+    "heartbeat_age_s": 0.13141083717346191,
+    "heartbeat": 1793091858.9007509,
+    "session_id": "36482e31-5e09-49e4-955c-6a7efc106509",
+    "checks": {
+      "sensor_ready": true,
+      "heartbeat_fresh": true,
+      "scene_hash_matches": true,
+      "loaded_hash_matches": true,
+      "session_matches": true
+    }
+  },
+  "scene_session_verified": true,
+  "weight_file": "/home/lyh/YOPO-source/YOPO/saved/YOPO_1/epoch50.pth",
+  "weight_sha256": "09ec31094ed83e09702efc1facf18076564ebbe1afc164960c41036e16ba229f",
+  "plan_from_reference": false,
+  "use_sim_time": false,
+  "terminal_settings": {
+    "version": "terminal_v1",
+    "scene_sha256": "97c043da275bfd73311ec00f4adabbf8c6e6eab1bbf799053f1a0ea80a88933d",
+    "trigger_distance_m": 5.0,
+    "start_x_min_m": 25.7,
+    "body_radius_m": 0.35,
+    "extra_clearance_m": 0.3,
+    "max_speed_mps": 2.1,
+    "max_accel_mps2": 0.6666666666666666,
+    "max_jerk_mps3": 2.0,
+    "curve_step_s": 0.05,
+    "durations_s": [
+      3.5,
+      4.0,
+      4.5,
+      5.0,
+      5.5,
+      6.0,
+      6.5,
+      7.0,
+      7.5,
+      8.0
+    ]
+  },
+  "height_settings": {
+    "version": "height_v1",
+    "target_m": 2.0,
+    "tolerance_m": 0.3,
+    "max_vertical_speed_mps": 0.5,
+    "max_vertical_accel_mps2": 0.6666666666666666,
+    "max_vertical_jerk_mps3": 2.0,
+    "curve_step_s": 0.05,
+    "max_cruise_reference_age_s": 0.25,
+    "body_radius_m": 0.35,
+    "tracking_margin_m": 0.3,
+    "scene_sha256": "97c043da275bfd73311ec00f4adabbf8c6e6eab1bbf799053f1a0ea80a88933d"
+  },
+  "variant": "S7C_height_v1_known_map",
+  "goal_publish_ros_time": 1793091831.8450103,
+  "start_odom_stamp": 1793091831.8375633,
+  "start_position": [
+    0.0,
+    0.0,
+    2.007999912961763
+  ],
+  "start_velocity": [
+    0.0,
+    0.0,
+    -2.0693578942571556e-09
+  ],
+  "control_health_at_finish": {
+    "healthy": true,
+    "ages_s": {
+      "cmd_wall": 0.012695018999920649,
+      "so3_wall": 0.012557161000017913,
+      "mode_wall": 0.052532769999970697
+    },
+    "command_samples": 1359,
+    "so3_samples": 1361,
+    "modes_seen": [
+      "CRUISE",
+      "TERMINAL",
+      "HOLD"
+    ],
+    "mode": "HOLD"
+  },
+  "terminal_plan": {
+    "start_ros_time": 1793091846.897563,
+    "start_position": [
+      25.722551747624316,
+      -0.24273381366346142,
+      2.000006283791398
+    ],
+    "start_velocity": [
+      1.8287553913863739,
+      0.07926957312847005,
+      1.7832723432595504e-05
+    ],
+    "duration_s": 4.5,
+    "coefficients": [
+      [
+        25.722551747624316,
+        -0.24273381366346142,
+        2.000006283791398
+      ],
+      [
+        1.8287553913863739,
+        0.07926957312847005,
+        1.7832723432595504e-05
+      ],
+      [
+        -0.08782610764290122,
+        -0.011018700117582452,
+        -2.6429417468280346e-06
+      ],
+      [
+        -0.013898238731073148,
+        0.010495974697493077,
+        -4.211388044347443e-06
+      ],
+      [
+        -0.008930262423489098,
+        -0.003552357517378774,
+        1.4038742958084754e-06
+      ],
+      [
+        0.0014929813058615243,
+        0.0003302435995203807,
+        -1.2189195785482715e-07
+      ]
+    ],
+    "reference_bounds": {
+      "speed": 1.8304726021076376,
+      "acceleration": 0.595392727825715,
+      "jerk": 0.7703392252876167
+    }
+  },
+  "height_evidence": {
+    "accepted": 497,
+    "rejected": 0
+  },
+  "finish_reason": "post_entry_window_complete",
+  "samples": 2723,
+  "first_entry_elapsed_s": 17.22000217437744,
+  "goal_region_entered": true,
+  "observed_duration_s": 27.22000241279602,
+  "frame_id": "world",
+  "collision_detected": false,
+  "first_contact": null,
+  "minimum_building_clearance_m": 2.1751898514182946,
+  "minimum_obstacle_clearance_m": 1.6498809041001583,
+  "max_geometry_odom_gap_s": 0.010108470916748047,
+  "geometry_coverage_valid": true,
+  "outside_evaluation_domain": false,
+  "route_corridor_respected": true,
+  "route_gates_crossed": [
+    10,
+    20
+  ],
+  "route_completed": true,
+  "body_radius_m": 0.35,
+  "collision_model": "Assumed sphere vs solid AABBs and ground; straight segments between odometry samples; no impact physics"
+}

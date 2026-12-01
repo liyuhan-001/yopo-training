@@ -1,0 +1,44 @@
+void Maps::forest()
+{
+  // STAGE7 fixed building scene. Slot 5 is reused only while this patch is installed.
+  // Geometry and this code are generated together from scene.json.
+  info.cloud->clear();
+  const double resolution = 0.1;
+  const double boxes[][6] = {
+    {5, 3, 0, 14, 9, 8},
+    {16, 3, 0, 25, 9, 8},
+    {5, -9, 0, 14, -3, 8},
+    {16, -9, 0, 25, -3, 8}
+  };
+  for (const auto &b : boxes) {
+    const int nx = static_cast<int>(std::ceil((b[3]-b[0])/resolution));
+    const int ny = static_cast<int>(std::ceil((b[4]-b[1])/resolution));
+    const int nz = static_cast<int>(std::ceil((b[5]-b[2])/resolution));
+    for (int ix=0; ix<=nx; ++ix)
+      for (int iy=0; iy<=ny; ++iy)
+        for (int iz=0; iz<=nz; ++iz) {
+          if (ix!=0 && ix!=nx && iy!=0 && iy!=ny && iz!=0 && iz!=nz) continue;
+          pcl::PointXYZ point;
+          point.x = b[0]+(b[3]-b[0])*ix/nx;
+          point.y = b[1]+(b[4]-b[1])*iy/ny;
+          point.z = b[2]+(b[5]-b[2])*iz/nz;
+          info.cloud->points.push_back(point);
+        }
+  }
+  // Fixed ground covers the map tile. Evaluation is restricted to its interior.
+  for (int ix=0; ix<=1000; ++ix)
+    for (int iy=0; iy<=600; ++iy) {
+      pcl::PointXYZ point;
+      point.x = -50.0+ix*resolution;
+      point.y = -30.0+iy*resolution;
+      point.z = 0.0;
+      info.cloud->points.push_back(point);
+    }
+  info.cloud->width = info.cloud->points.size();
+  info.cloud->height = 1;
+  info.cloud->is_dense = true;
+  ros::param::set("/stage7/loaded_scene_sha256", std::string("97c043da275bfd73311ec00f4adabbf8c6e6eab1bbf799053f1a0ea80a88933d"));
+  ros::param::set("/stage7/loaded_point_count", static_cast<int>(info.cloud->points.size()));
+  ROS_WARN("STAGE7 FIXED BUILDINGS: S7_A_straight_w6_h8_v1 (not forest)");
+}
+

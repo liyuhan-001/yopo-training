@@ -1,0 +1,17 @@
+{
+  "offline_tests_passed": 26,
+  "geometry_policy_analyzer_runtime": 22,
+  "install_supervisor": 4,
+  "terminal_grid_states": 72,
+  "ubuntu_compilation_executed": false,
+  "ros_flight_executed": false,
+  "new_yopo_files": 11,
+  "baseline_dependencies": 130,
+  "single_final_goal": [
+    20,
+    25,
+    2
+  ],
+  "waypoints_sent": false,
+  "synthetic_fixtures_not_flights": true
+}

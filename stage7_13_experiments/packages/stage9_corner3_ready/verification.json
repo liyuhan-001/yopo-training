@@ -1,0 +1,12 @@
+{
+  "offline_tests_passed": 24,
+  "policy_runtime_analyzer_tests": 20,
+  "install_supervisor_tests": 4,
+  "terminal_grid_states": 108,
+  "ubuntu_ros_flight_executed": false,
+  "simulator_rebuild_required": false,
+  "baseline_files_unchanged": 122,
+  "new_yopo_files": 4,
+  "scene_sha256": "806e61fabbb2641337d741d94b584e4eae555e1c0d7bca2d004bc672053b64fd",
+  "fixture_note": "Time-scaled historical states and synthetic L-shaped trajectories are offline test fixtures, not S9B flights."
+}

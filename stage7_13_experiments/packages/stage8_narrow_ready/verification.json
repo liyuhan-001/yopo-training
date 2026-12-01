@@ -1,0 +1,13 @@
+{
+  "offline_tests_passed": 20,
+  "python38_syntax_checked": true,
+  "ubuntu_compile_verified": false,
+  "ros_runtime_verified": false,
+  "baseline_files_modified": false,
+  "scene_sha256": "282a21a2b9b94337153a40e235e48d2b32f73c5b9afff560091c42f40af2f231",
+  "tests": [
+    "work/test_narrow.py (16)",
+    "work/test_narrow_install_run.py (4)"
+  ],
+  "interpretation": "Offline unit, mocked runtime, installation isolation and synthetic analyzer integration only. No flight in this scene has been observed."
+}
